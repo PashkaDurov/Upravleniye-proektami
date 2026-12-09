@@ -14,5 +14,5 @@
 | CRM и запуск работы | [lesson_05](lesson_05/README.md) | [texts.md](lesson_05/texts.md) |
 | Рабочее пространство выполнения проекта | [lesson_06](lesson_06/README.md) | [texts.md](lesson_06/texts.md) |
 | Автоматизация, контроль и маршрут согласования | [lesson_07](lesson_07/README.md) | [texts.md](lesson_07/texts.md) |
-| Управленческие решения | [lesson_08](lesson_08/README.md) | — |
+| Автоматизация маршрута проверки | [lesson_08](lesson_08/README.md) | — |
 | Первый релиз, приоритеты и масштабирование | [Видеокейсы и домашняя работа](project-management-cases/README.md) | [report.md](https://github.com/PashkaDurov/Upravleniye-proektami/blob/main/project-management-cases/report.md) |
