@@ -1,32 +1,35 @@
-# Отчёт. От требований к плану работ
+# Отчёт по теме 4. План работ
 
-Замените `[[...]]` своими ссылками. Снимки загрузите в `screenshots/`.
+Репозиторий: https://github.com/PashkaDurov/Upravleniye-proektami
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Проект: https://b24-z0hc87.bitrix24.ru/workgroups/group/2/tasks/
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ]]
+Источник требований: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/6/
 
-Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_ТЕМЫ_3]]
+Общая задача: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/8/
 
-Общая задача: [[ССЫЛКА_НА_ОБЩУЮ_ЗАДАЧУ]]
+А1: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/10/
 
-А1: [[ССЫЛКА_НА_А1]]
+А2: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/12/
 
-А2: [[ССЫЛКА_НА_А2]]
+Б: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/14/
 
-Б: [[ССЫЛКА_НА_Б]]
+В: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/16/
 
-В: [[ССЫЛКА_НА_В]]
+Г: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/18/
 
-Г: [[ССЫЛКА_НА_Г]]
+## Итог
+
+Разбил работу на резерв, обработку срока и оплаты, сообщение покупателю, подготовку данных и сквозную проверку.
 
 ## Скриншоты
 
-- [Общая задача и подзадачи](screenshots/01-parent.png)
-- [А1: создание резерва](screenshots/02-create-reservation.png)
-- [А2: срок, отмена и оплата](screenshots/03-reservation-state.png)
-- [Б: интерфейс покупателя](screenshots/04-customer-message.png)
-- [В: данные и пункты подготовки](screenshots/05-test-data.png)
-- [Г: сквозная проверка](screenshots/06-integration-check.png)
-- [Порядок работ в чате](screenshots/07-work-order.png)
-- [Задачи проекта и статусы](screenshots/08-project-plan.png)
+- [Создание общей задачи](screenshots/01.png)
+- [Создание резерва](screenshots/02.png)
+- [Источник требований и подзадачи](screenshots/03.png)
+- [Общая задача](screenshots/04.png)
+- [Сообщение покупателю](screenshots/05.png)
+- [Начало чек-листа](screenshots/06.png)
+- [Чек-лист подготовки данных](screenshots/07.png)
+- [Сквозная проверка](screenshots/08.png)
+- [Порядок работ](screenshots/09.png)

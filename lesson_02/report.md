@@ -1,25 +1,28 @@
-# Отчёт по теме 2. Проект, задача и результат
+# Отчёт по теме 2. Проект, задачи и результат
 
-Замените пять заглушек в полях ниже своими полными ссылками `https://...`.
-Скриншоты загрузите в `screenshots/` с указанными ниже именами.
-Ссылки на снимки уже готовы — не удаляйте их.
+Репозиторий: https://github.com/PashkaDurov/Upravleniye-proektami
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Проект: https://b24-z0hc87.bitrix24.ru/workgroups/group/2/tasks/
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ_БИТРИКС24]]
+Задача 1: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/2/
 
-Задача 1: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРАВИЛАХ]]
+Задача 2: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/4/
 
-Задача 2: [[ССЫЛКА_НА_ЗАДАЧУ_О_КАРТОЧКЕ]]
+Задача 3: https://b24-z0hc87.bitrix24.ru/company/personal/user/1/tasks/task/view/6/
 
-Задача 3: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ]]
+## Итог
+
+Описал правила резерва и два примера. Добавил задачи по карточке товара и проверкам.
 
 ## Скриншоты
 
-- [Проект: название, цель и границы](screenshots/01-project.png)
-- [Условия первой задачи](screenshots/02-task-reservation.png)
-- [Результат: правила и два примера](screenshots/03-result.png)
-- [Самопроверка или отзыв](screenshots/04-review.png)
-- [Завершённая первая задача](screenshots/05-completed.png)
-- [Условия задачи о карточке товара](screenshots/06-task-product-card.png)
-- [Условия задачи о проверках](screenshots/07-task-checks.png)
+- [Проект](screenshots/01.png)
+- [Цель и границы проекта](screenshots/02.png)
+- [Задача о правилах резервирования](screenshots/03.png)
+- [Задачи проекта](screenshots/04.png)
+- [Начало работы](screenshots/05.png)
+- [Правила и примеры](screenshots/06.png)
+- [Завершение задачи](screenshots/07.png)
+- [Диаграмма Ганта](screenshots/08.png)
+- [Задача о карточке товара](screenshots/09.png)
+- [Задача о проверках](screenshots/10.png)
